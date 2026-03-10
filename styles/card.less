@@ -1,0 +1,44 @@
+.profile-card {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background: white;
+    padding: 40px;
+
+    border-radius: 16px;
+    margin-bottom: 40px;
+
+    .shadow-lg();
+}
+
+
+
+.card {
+    background: @content-primary-background;
+    padding: 25px;
+    width: 260px;
+
+    border-radius: 12px;
+
+    transition: 0.3s;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    margin-top: 0;
+    color: @colorSecundario;
+}
+
+.card p {
+    font-size: 14px;
+    text-align: left;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.15);
+}
